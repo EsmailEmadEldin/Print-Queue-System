@@ -5,7 +5,7 @@ This project simulates a printer queue using a Priority Queue implemented with a
 
 ## Features
 - Job scheduling based on arrival time and duration
-- File-based input (printer.txt)
+- File-based input 
 - Execution simulation
 - Waiting time calculation
 - Total printer occupation time
@@ -20,7 +20,7 @@ g++ src/main.cpp -o printqueue
 ## How to Run
 ./printqueue
 
-## Input Format (printer.txt)
+## Input Format 
 PC_NAME HH:MM DURATION
 
 Example:
