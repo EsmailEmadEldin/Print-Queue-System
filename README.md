@@ -31,6 +31,3 @@ PC1 08:30 10
 - Waiting time
 - Total occupation time
 - Average waiting time
-
-## Author
-Esmail Emad El-Din Mohamed
