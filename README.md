@@ -31,3 +31,10 @@ PC1 08:30 10
 - Waiting time
 - Total occupation time
 - Average waiting time
+
+---
+
+## 👤 Author
+
+- [Esmail Emad El-Din](https://github.com/EsmailEmadEldin)
+- [Yousef Tarek](https://github.com/yousseftarekk265)
